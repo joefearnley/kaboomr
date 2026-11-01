@@ -6,7 +6,7 @@ This is a bookmarking service written using [Laravel](https://laravel.com) and [
 
 ## Installation
 
-See [Laravel's server requirements](https://laravel.com/docs/8.x#server-requirements) for the system requirements.
+See [Laravel's server requirements](https://laravel.com/docs/11.x/deployment#server-requirements) for the system requirements. This project requires PHP 8.2 or newer.
 
 - Clone this repository
 ```bash
