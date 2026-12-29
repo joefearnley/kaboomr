@@ -1,5 +1,3 @@
-require('./bootstrap');
-
 const confirmBookmarkDeleteButtons = document.querySelectorAll('.confirm-bookmark-delete');
 
 confirmBookmarkDeleteButtons.forEach(el => el.addEventListener('click', event => {

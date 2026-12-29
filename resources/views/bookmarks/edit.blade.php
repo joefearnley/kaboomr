@@ -57,5 +57,5 @@
 @endsection
 
 @section('scripts')
-<script src="{{ asset('js/bookmarkForm.js') }}" defer></script>
+@vite('resources/js/bookmarkForm.js')
 @endsection
